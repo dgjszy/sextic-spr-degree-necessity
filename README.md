@@ -1,5 +1,8 @@
 # Sextic SPR: Necessity of Numerator Degree Six
 
+> [!NOTE]
+> Development and maintenance have moved to [RobustSPR](https://github.com/dgjszy/RobustSPR) (private, access required).
+
 [简体中文](README.zh-CN.md)
 
 A standalone Lean 4 / mathlib proof of an explicit sextic interval example showing that a common SPR numerator can genuinely require degree six.

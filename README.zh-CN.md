@@ -1,5 +1,8 @@
 # 六阶 SPR：六次分子的必要性
 
+> [!NOTE]
+> 后续开发与维护已迁至 [RobustSPR](https://github.com/dgjszy/RobustSPR)（私有仓库，需访问权限）。
+
 [English](README.md)
 
 本仓库是一个独立的 Lean 4 / mathlib 证明工程，通过一个显式六阶区间实例，说明公共 SPR 分子确实可能必须达到六次。
