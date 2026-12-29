@@ -1,7 +1,7 @@
 # 六阶 SPR：六次分子的必要性
 
 > [!NOTE]
-> 后续开发与维护已迁至 [RobustSPR](https://github.com/dgjszy/RobustSPR)（私有仓库，需访问权限）。
+> 后续开发与维护已迁至 [RobustSPR](https://github.com/dgjszy/RobustSPR)。
 
 [English](README.md)
 
